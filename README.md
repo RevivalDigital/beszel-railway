@@ -1,5 +1,7 @@
 # Beszel Hub on Railway
 
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/beszel-hub-1?referralCode=247&utm_medium=integration&utm_source=template&utm_campaign=generic)
+
 Lightweight, open-source server monitoring hub powered by PocketBase. Monitor CPU, RAM, Disk I/O, Network bandwidth, and Docker container stats across all your servers with built-in alerts.
 
 ## Features
