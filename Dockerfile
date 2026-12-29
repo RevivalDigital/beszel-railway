@@ -1,8 +1,5 @@
 FROM henrygd/beszel:latest
 
-# Pastikan direktori data tersedia
-RUN mkdir -p /beszel_data
-
 # Expose port default Beszel (PocketBase)
 EXPOSE 8090
 
